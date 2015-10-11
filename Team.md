@@ -1,4 +1,5 @@
 ## Project 1
+### Tech
 - [Gaurav](https://github.com/gprogrammer007)
 
 
