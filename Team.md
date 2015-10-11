@@ -1,6 +1,6 @@
 ## Project 1
-@gprogrammer007
+- [Gaurav](https://github.com/gprogrammer007)
 
 
 ## Project 2
-@gprogrammer007
+- [Gaurav](https://github.com/gprogrammer007)
