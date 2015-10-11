@@ -1,5 +1,7 @@
 ## Project 1
-### Tech
+### PM
+### QA
+### Dev
 - [Gaurav](https://github.com/gprogrammer007)
 
 
